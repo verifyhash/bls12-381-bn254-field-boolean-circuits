@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these verified BLS12-381 and BN254 prime-field Boolean circuits, please cite this repository."
+title: "BLS12-381 and BN254 (alt_bn128) ZK Pairing Prime-Field Zero-NOT Boolean Circuits"
+authors:
+  - name: "VerifyHash"
+license: MIT
+repository-code: "https://github.com/verifyhash/bls12-381-bn254-field-boolean-circuits"

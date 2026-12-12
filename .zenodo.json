@@ -1,0 +1,26 @@
+{
+  "title": "BLS12-381 and BN254 (alt_bn128) ZK Pairing Prime-Field Zero-NOT Boolean Circuits (39 Circuits + 12 Kissat SAT Miters)",
+  "upload_type": "software",
+  "description": "Thirty-nine verified zero-NOT {AND, XOR, XNOR} Boolean circuits implementing canonical modular arithmetic (ModAdd, ModSub, ModNeg, ModSqr, ModMul) for the four ZK pairing prime fields of BN254 (Fp 254-bit, Fr 254-bit) and BLS12-381 (Fr 255-bit, Fp 381-bit). Highlights: BN254 Fp ModMul (min_and: 70,364 AND / AD=1276; min_ad: 175,405 AND / AD=54), BN254 Fr ModMul (min_and: 68,774 AND; min_ad: 172,110 AND / AD=54), BLS12-381 Fr ModMul (min_and: 67,589 AND; min_ad: 169,130 AND / AD=54), and BLS12-381 Fp (381-bit) ModMul (min_and: 134,831 AND) and ModSqr (min_and: 92,087 AND; min_ad: 228,277 AND / AD=56). All 12 linear min_and === min_ad pairs are formally proven UNSAT via bundled Kissat Tseitin SAT miters.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "BLS12-381",
+    "BN254",
+    "alt_bn128",
+    "pairing-friendly curves",
+    "zero-knowledge proofs",
+    "Groth16",
+    "Boolean circuits",
+    "Barrett reduction",
+    "Karatsuba multiplication",
+    "MPC",
+    "AND-depth",
+    "SAT verification"
+  ]
+}
